@@ -12,6 +12,10 @@ Extensive experiments on 32 simulated benchmark datasets and four real ST datase
 ![StyleDecon](fig1.png)
 **Figure 1:** Synthetic pseudo-spots provide composition labels but differ from target ST spots. StyleDecon disentangles composition-related content from domain-specific style and transfers pseudo-spot supervision to target ST spots for cell-type composition inference.
 
+![StyleDecon](fig2.jpg)
+**Figure 2:** Overview of the StyleDecon framework. (A) Stochastic pseudo-spot synthesis generates composition-annotated pseudo-spots from scRNA-seq references and calibrates library sizes to match target ST data. (B) Domain-adaptive content-style learning integrates masked reconstruction, content-guided cross-domain style transfer (CGST), and content alignment. (C) The deconvolution predictor is trained on pseudo-spot compositions. (D) The learned content encoder and predictor infer cell-type compositions for target ST spots.
+
+
 Synthetic pseudo-spots are commonly used to generate cell-type composition labels for spatial transcriptomics (ST) deconvolution, but they suffer from domain mismatch with real target ST spots, limiting direct supervision.
 Our approach addresses this gap by decoupling biological composition signals from dataset-specific style variations to enable effective cross-domain knowledge transfer.
 
