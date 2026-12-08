@@ -1,6 +1,5 @@
 # StyleDecon
-
-## StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics**
+**StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics**
 
 
 ## Overview
