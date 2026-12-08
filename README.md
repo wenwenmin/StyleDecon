@@ -30,3 +30,8 @@ All data used in this work are available at:  https://doi.org/10.5281/zenodo.142
 
 ## Running demo
 We provide demos for real ST datasets datasets as references. The [Tutorials folders](https://github.com/wenwenmin/StyleDecon/tree/main/Tutorials) includes the running results of StyleDecon on all datasets used in this study, along with the code for downstream analysis.
+
+
+##  Citing
+
+StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics, **AAAI 2027**
