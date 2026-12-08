@@ -33,5 +33,4 @@ We provide demos for real ST datasets datasets as references. The [Tutorials fol
 
 
 ##  Citing
-
 StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics, **AAAI 2027**
