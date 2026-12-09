@@ -9,7 +9,7 @@ However, pseudo-spots generated from scRNA-seq references exhibit substantial di
 To address this problem, we propose StyleDecon, a content-style disentangled adaptation framework for robust cell-type deconvolution in ST data. StyleDecon synthesizes composition-annotated pseudo-spots from scRNA-seq references and learns content and style embeddings to separate biological signals associated with cell-type composition from domain-specific measurement variation. It further transfers pseudo-spot supervision to target ST spots through content-guided cross-domain style transfer (CGST) and domain-adaptive content alignment, enabling composition inference from a transferable content space.
 Extensive experiments on 32 simulated benchmark datasets and four real ST datasets demonstrate that StyleDecon achieves competitive overall deconvolution performance compared with representative state-of-the-art methods and produces biologically coherent spatial cell-type composition maps.
 
-![StyleDecon](fig1.png)
+![StyleDecon](fig1.jpg)
 **Figure 1:** Synthetic pseudo-spots provide composition labels but differ from target ST spots. StyleDecon disentangles composition-related content from domain-specific style and transfers pseudo-spot supervision to target ST spots for cell-type composition inference.
 
 ![StyleDecon](fig2.png)
